@@ -1,0 +1,581 @@
+{
+ "tag": "FAILURE MODE · INDIAN HISTORY",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "palette": {
+  "bg": [
+   40,
+   22,
+   16
+  ],
+  "grid": [
+   66,
+   40,
+   28
+  ],
+  "ink": [
+   250,
+   236,
+   210
+  ],
+  "cyan": [
+   120,
+   200,
+   190
+  ],
+  "dim": [
+   190,
+   160,
+   130
+  ],
+  "orange": [
+   240,
+   150,
+   60
+  ]
+ },
+ "music": {
+  "root": 110,
+  "bpm": 84
+ },
+ "scenes": [
+  {
+   "say": "Nearly 700 years ago, a sultan of Delhi tried to invent modern money.",
+   "stick": [
+    [
+     0,
+     "wave"
+    ]
+   ],
+   "items": [
+    {
+     "type": "text",
+     "t": "DELHI · AROUND 1330",
+     "y": 290,
+     "size": 50,
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "emoji",
+     "e": "👑",
+     "x": 540,
+     "y": 480,
+     "h": 170,
+     "at": 0.4
+    },
+    {
+     "type": "coin",
+     "x": 540,
+     "y": 800,
+     "r": 190,
+     "metal": "silver",
+     "t": "TANKA",
+     "at": 1.6,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "Muhammad bin Tughluq ordered that cheap brass and copper coins be worth the same as silver ones.",
+   "stick": [
+    [
+     0,
+     "point"
+    ]
+   ],
+   "items": [
+    {
+     "type": "text",
+     "t": "THE ROYAL ORDER",
+     "y": 300,
+     "size": 56,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "coin",
+     "x": 280,
+     "y": 640,
+     "r": 170,
+     "metal": "copper",
+     "t": "TOKEN",
+     "at": 1.8,
+     "sfx": "blip"
+    },
+    {
+     "type": "text",
+     "t": "=",
+     "x": 540,
+     "y": 640,
+     "size": 170,
+     "color": "ink",
+     "at": 3.6
+    },
+    {
+     "type": "coin",
+     "x": 800,
+     "y": 640,
+     "r": 170,
+     "metal": "silver",
+     "t": "TANKA",
+     "at": 4.6,
+     "sfx": "blip"
+    },
+    {
+     "type": "text",
+     "t": "same value?",
+     "y": 940,
+     "size": 64,
+     "color": "dim",
+     "at": 5.6
+    }
+   ]
+  },
+  {
+   "say": "Within a few years, the plan collapsed. What went wrong? Three seconds.",
+   "timer": true,
+   "items": [
+    {
+     "type": "quiz",
+     "q": "What went wrong?",
+     "y": 330,
+     "options": [
+      "The coins rusted",
+      "People forged them",
+      "The mint burned down"
+     ],
+     "answer": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "People forged them at home!",
+   "hold": 0.6,
+   "stick": [
+    [
+     0,
+     "happy"
+    ]
+   ],
+   "items": [
+    {
+     "type": "quiz",
+     "q": "What went wrong?",
+     "y": 330,
+     "options": [
+      "The coins rusted",
+      "People forged them",
+      "The mint burned down"
+     ],
+     "answer": 1,
+     "at": -2,
+     "reveal": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The new coins were easy to copy, so homes turned into mints. Fakes flooded the markets, and traders stopped trusting them.",
+   "stick": [
+    [
+     0,
+     "think"
+    ],
+    [
+     4.5,
+     "nervous"
+    ]
+   ],
+   "items": [
+    {
+     "type": "emoji",
+     "e": "🏠",
+     "x": 540,
+     "y": 330,
+     "h": 150,
+     "at": 0.2
+    },
+    {
+     "type": "coin",
+     "x": 300,
+     "y": 560,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 1.2,
+     "sfx": "blip"
+    },
+    {
+     "type": "coin",
+     "x": 470,
+     "y": 520,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 1.48
+    },
+    {
+     "type": "coin",
+     "x": 640,
+     "y": 560,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 1.76
+    },
+    {
+     "type": "coin",
+     "x": 800,
+     "y": 600,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 2.04,
+     "sfx": "blip"
+    },
+    {
+     "type": "coin",
+     "x": 220,
+     "y": 720,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 2.32
+    },
+    {
+     "type": "coin",
+     "x": 390,
+     "y": 700,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 2.6
+    },
+    {
+     "type": "coin",
+     "x": 560,
+     "y": 690,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 2.88,
+     "sfx": "blip"
+    },
+    {
+     "type": "coin",
+     "x": 730,
+     "y": 740,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 3.16
+    },
+    {
+     "type": "coin",
+     "x": 880,
+     "y": 770,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 3.44
+    },
+    {
+     "type": "coin",
+     "x": 300,
+     "y": 880,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 3.72,
+     "sfx": "blip"
+    },
+    {
+     "type": "coin",
+     "x": 470,
+     "y": 860,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 4.0
+    },
+    {
+     "type": "coin",
+     "x": 640,
+     "y": 880,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 4.28
+    },
+    {
+     "type": "coin",
+     "x": 810,
+     "y": 920,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 4.56,
+     "sfx": "blip"
+    },
+    {
+     "type": "coin",
+     "x": 390,
+     "y": 1010,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 4.84
+    },
+    {
+     "type": "coin",
+     "x": 560,
+     "y": 1000,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 5.12
+    },
+    {
+     "type": "coin",
+     "x": 730,
+     "y": 1040,
+     "r": 80,
+     "metal": "copper",
+     "t": "1",
+     "at": 5.4,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "So the sultan took the coins back, swapping them for real silver and gold from the royal treasury. Huge heaps of copper piled up, and the treasury took a massive loss.",
+   "stick": [
+    [
+     0,
+     "nervous"
+    ]
+   ],
+   "items": [
+    {
+     "type": "text",
+     "t": "ROYAL TREASURY",
+     "y": 300,
+     "size": 60,
+     "color": "orange",
+     "at": 0.1
+    },
+    {
+     "type": "emoji",
+     "e": "📉",
+     "x": 540,
+     "y": 450,
+     "h": 140,
+     "at": 6.5,
+     "sfx": "boom",
+     "dur": 0
+    },
+    {
+     "type": "coin",
+     "x": 200,
+     "y": 900,
+     "r": 75,
+     "metal": "copper",
+     "at": 0.6
+    },
+    {
+     "type": "coin",
+     "x": 336,
+     "y": 900,
+     "r": 75,
+     "metal": "copper",
+     "at": 0.75
+    },
+    {
+     "type": "coin",
+     "x": 472,
+     "y": 900,
+     "r": 75,
+     "metal": "copper",
+     "at": 0.9
+    },
+    {
+     "type": "coin",
+     "x": 608,
+     "y": 900,
+     "r": 75,
+     "metal": "copper",
+     "at": 1.05
+    },
+    {
+     "type": "coin",
+     "x": 744,
+     "y": 900,
+     "r": 75,
+     "metal": "copper",
+     "at": 1.2
+    },
+    {
+     "type": "coin",
+     "x": 880,
+     "y": 900,
+     "r": 75,
+     "metal": "copper",
+     "at": 1.35
+    },
+    {
+     "type": "coin",
+     "x": 260,
+     "y": 805,
+     "r": 75,
+     "metal": "copper",
+     "at": 1.5
+    },
+    {
+     "type": "coin",
+     "x": 396,
+     "y": 805,
+     "r": 75,
+     "metal": "copper",
+     "at": 1.65
+    },
+    {
+     "type": "coin",
+     "x": 532,
+     "y": 805,
+     "r": 75,
+     "metal": "copper",
+     "at": 1.8
+    },
+    {
+     "type": "coin",
+     "x": 668,
+     "y": 805,
+     "r": 75,
+     "metal": "copper",
+     "at": 1.95
+    },
+    {
+     "type": "coin",
+     "x": 804,
+     "y": 805,
+     "r": 75,
+     "metal": "copper",
+     "at": 2.1
+    },
+    {
+     "type": "coin",
+     "x": 940,
+     "y": 805,
+     "r": 75,
+     "metal": "copper",
+     "at": 2.25
+    },
+    {
+     "type": "coin",
+     "x": 200,
+     "y": 710,
+     "r": 75,
+     "metal": "copper",
+     "at": 2.4
+    },
+    {
+     "type": "coin",
+     "x": 336,
+     "y": 710,
+     "r": 75,
+     "metal": "copper",
+     "at": 2.55
+    },
+    {
+     "type": "coin",
+     "x": 472,
+     "y": 710,
+     "r": 75,
+     "metal": "copper",
+     "at": 2.7
+    },
+    {
+     "type": "coin",
+     "x": 608,
+     "y": 710,
+     "r": 75,
+     "metal": "copper",
+     "at": 2.85
+    },
+    {
+     "type": "coin",
+     "x": 744,
+     "y": 710,
+     "r": 75,
+     "metal": "copper",
+     "at": 3.0
+    },
+    {
+     "type": "coin",
+     "x": 880,
+     "y": 710,
+     "r": 75,
+     "metal": "copper",
+     "at": 3.15
+    }
+   ]
+  },
+  {
+   "say": "Today, almost every coin is token money. His idea was not crazy. His coins were just too easy to copy. Did you get it right? Follow for the next one.",
+   "hold": 1.6,
+   "bubble": [
+    8.0,
+    "Follow for more!"
+   ],
+   "stick": [
+    [
+     0,
+     "point"
+    ]
+   ],
+   "items": [
+    {
+     "type": "text",
+     "t": "GOOD IDEA.",
+     "y": 480,
+     "size": 120,
+     "color": "cyan",
+     "stroke": 6,
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "t": "EASY TO FAKE.",
+     "y": 660,
+     "size": 120,
+     "color": "orange",
+     "stroke": 6,
+     "at": 3.2
+    },
+    {
+     "type": "coin",
+     "x": 540,
+     "y": 920,
+     "r": 120,
+     "metal": "copper",
+     "t": "1",
+     "at": 3.6
+    }
+   ]
+  }
+ ],
+ "yt": {
+  "title": "The Delhi Sultan Who Tried to Invent Modern Money #shorts",
+  "description": "Around 1330, Muhammad bin Tughluq made brass and copper token coins worth the same as silver. They were so easy to forge that the experiment collapsed, and the treasury had to buy them back. Did you guess what went wrong?\n\n#shorts #indianhistory #history #india #quiz",
+  "tags": [
+   "muhammad bin tughluq",
+   "token currency",
+   "indian history",
+   "delhi sultanate",
+   "history quiz",
+   "failure mode",
+   "shorts"
+  ]
+ }
+}

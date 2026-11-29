@@ -128,6 +128,16 @@ def item(im, d, it, ts):
     elif k == 'emoji':
         s = back(min(1, ts / 0.35)); e = emoji_img(it['e'], it.get('h', 120) * max(0.05, s))
         im.alpha_composite(e, (int(it['x'] - e.width / 2), int(it['y'] - e.height / 2)))
+    elif k == 'coin':
+        s = back(min(1, ts / 0.3)); r = it.get('r', 120) * max(0.05, s); x, y = it['x'], it['y']
+        m = {'silver': ((205, 210, 220), (150, 155, 170)), 'copper': ((205, 120, 70), (150, 80, 45)), 'gold': ((240, 195, 70), (180, 135, 40))}[it.get('metal', 'silver')]
+        d.ellipse((x - r - 5, y - r - 5, x + r + 5, y + r + 5), fill=INK)
+        d.ellipse((x - r, y - r, x + r, y + r), fill=m[0], outline=m[1], width=max(2, int(r * 0.08)))
+        d.ellipse((x - r * 0.72, y - r * 0.72, x + r * 0.72, y + r * 0.72), outline=m[1], width=max(1, int(r * 0.04)))
+        if it.get('t') and s > 0.9:
+            fs = r * 0.42
+            while fs > 10 and d.textlength(it['t'], font=F(fs)) > r * 1.25: fs -= 2
+            d.text((x, y), it['t'], font=F(fs), fill=m[1], anchor='mm')
     elif k == 'bar':
         L = it['len'] * u; col = C(it.get('color', 'orange'))
         rr(d, (it['x'], it['y'] - it['h'] / 2, it['x'] + max(it['h'], L), it['y'] + it['h'] / 2), it['h'] / 2, col)
