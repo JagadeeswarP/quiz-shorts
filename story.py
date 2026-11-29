@@ -138,6 +138,38 @@ def item(im, d, it, ts):
             fs = r * 0.42
             while fs > 10 and d.textlength(it['t'], font=F(fs)) > r * 1.25: fs -= 2
             d.text((x, y), it['t'], font=F(fs), fill=m[1], anchor='mm')
+    elif k == 'tower':
+        # Su Song-style clock tower: platform, 3 tiers, roofs, armillary sphere, turning water wheel. `apart` 0..1 scatters the parts.
+        x, base, h = it['x'], it['y'], it.get('h', 760); grow = ease(min(1, ts / 0.8))
+        ap = 0 if 'apart_at' not in it else ease((ts - (it['apart_at'] - it.get('at', 0))) / 1.2)
+        roof = C(it.get('roof', 'orange')); wood = (120, 70, 45); ink = PAL['ink']
+        offs = [(-190, 60, -14), (200, 20, 10), (-170, -70, -8), (150, -40, 16), (250, -90, 0)]
+        tiers = [(0.30, 0.26), (0.26, 0.22), (0.22, 0.2)]; y = base
+        for i, (wf, hf) in enumerate(tiers):
+            w, th = h * wf * 2 * grow, h * hf * grow; dx, dy, rot = [o * ap for o in offs[i]]
+            box = (x - w / 2 + dx, y - th + dy, x + w / 2 + dx, y + dy)
+            d.rectangle(box, fill=wood, outline=ink, width=4)
+            for j in range(1, 4): d.line([(box[0] + (box[2] - box[0]) * j / 4, box[1] + 12), (box[0] + (box[2] - box[0]) * j / 4, box[3])], fill=(90, 50, 30), width=4)
+            ry = box[1]; ov = w * 0.18
+            d.polygon([(box[0] - ov, ry + 10), (box[2] + ov, ry + 10), (box[2] - w * 0.1, ry - th * 0.32), (box[0] + w * 0.1, ry - th * 0.32)], fill=roof, outline=INK)
+            y = y - th - th * 0.32
+        # armillary sphere on top
+        dx, dy, _ = [o * ap for o in offs[4]]; r = h * 0.11 * grow; cx, cy = x + dx, y - r + dy
+        gold = C('yellow')
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=gold, width=6)
+        d.ellipse((cx - r, cy - r * 0.35, cx + r, cy + r * 0.35), outline=gold, width=5)
+        d.ellipse((cx - r * 0.35, cy - r, cx + r * 0.35, cy + r), outline=gold, width=5)
+        # water wheel bottom-left, turning
+        dx, dy, _ = [o * ap for o in offs[3]]; wr = h * 0.15 * grow; wx, wy = x - h * 0.42 + dx * -0.6, base - wr - 10 - dy * 0.5
+        d.ellipse((wx - wr, wy - wr, wx + wr, wy + wr), outline=C('cyan'), width=8)
+        a0 = ts * (1.6 if ap < 0.05 else 0.2)
+        for kk in range(8):
+            a = a0 + kk * math.pi / 4
+            d.line([(wx, wy), (wx + math.cos(a) * wr, wy + math.sin(a) * wr)], fill=C('cyan'), width=5)
+        if ap < 0.05:   # falling water
+            for kk in range(5):
+                yy = wy - wr * 1.6 + ((ts * 260 + kk * 40) % (wr * 1.2))
+                d.line([(wx - wr * 0.6, yy), (wx - wr * 0.6, yy + 22)], fill=C('cyan'), width=6)
     elif k == 'bar':
         L = it['len'] * u; col = C(it.get('color', 'orange'))
         rr(d, (it['x'], it['y'] - it['h'] / 2, it['x'] + max(it['h'], L), it['y'] + it['h'] / 2), it['h'] / 2, col)
@@ -213,10 +245,10 @@ def frame(story, BG, scenes, t):
     for at, m in sc.get('stick', []):
         if ts >= at: mood = m
     if sc.get('timer') and S['speech_end'] <= t < S['speech_end'] + 3.2: mood = 'nervous' if t > S['speech_end'] + 2.2 else 'think'
-    stick(d, 170, 1660, 270, mood, t)
+    if story.get('stickman', False): stick(d, 170, 1660, 270, mood, t)   # off by default (user request 2026-11-29)
     if sc.get('bubble') and ts >= sc['bubble'][0]:
         from quiz import bubble
-        bubble(d, 520, 1400, sc['bubble'][1], 44)
+        bubble(d, 520, 1400, sc['bubble'][1], 44) if story.get('stickman', False) else bubble(d, W / 2, 1450, sc['bubble'][1], 52)
     return im
 
 # ---------------- audio ----------------

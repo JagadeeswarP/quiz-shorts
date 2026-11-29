@@ -1,0 +1,318 @@
+{
+ "tag": "FAILURE MODE · CHINESE HISTORY",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "palette": {
+  "bg": [
+   10,
+   32,
+   30
+  ],
+  "grid": [
+   22,
+   56,
+   50
+  ],
+  "ink": [
+   242,
+   234,
+   212
+  ],
+  "cyan": [
+   110,
+   210,
+   180
+  ],
+  "dim": [
+   150,
+   185,
+   170
+  ],
+  "orange": [
+   220,
+   70,
+   50
+  ],
+  "yellow": [
+   240,
+   200,
+   90
+  ],
+  "red": [
+   240,
+   90,
+   70
+  ]
+ },
+ "music": {
+  "root": 123,
+  "bpm": 80
+ },
+ "scenes": [
+  {
+   "say": "Over 900 years ago, China built a clock tower 12 meters tall, driven by a water wheel.",
+   "stick": [
+    [
+     0,
+     "wave"
+    ]
+   ],
+   "items": [
+    {
+     "type": "text",
+     "t": "KAIFENG · 1094",
+     "y": 270,
+     "size": 50,
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "tower",
+     "x": 560,
+     "y": 1160,
+     "h": 600,
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "t": "12 m",
+     "x": 900,
+     "y": 780,
+     "size": 64,
+     "color": "yellow",
+     "at": 2.6,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "Built by Su Song, it had an early escapement, the oldest known chain drive, and 133 little figures that rang bells and showed the time.",
+   "stick": [
+    [
+     0,
+     "point"
+    ]
+   ],
+   "items": [
+    {
+     "type": "tower",
+     "x": 560,
+     "y": 1160,
+     "h": 600,
+     "at": -2
+    },
+    {
+     "type": "text",
+     "t": "ESCAPEMENT",
+     "x": 540,
+     "y": 260,
+     "size": 52,
+     "color": "yellow",
+     "at": 1.8,
+     "sfx": "blip",
+     "stroke": 6
+    },
+    {
+     "type": "text",
+     "t": "CHAIN DRIVE",
+     "x": 540,
+     "y": 330,
+     "size": 52,
+     "color": "yellow",
+     "at": 3.5,
+     "sfx": "blip",
+     "stroke": 6
+    },
+    {
+     "type": "text",
+     "t": "133 FIGURES",
+     "x": 540,
+     "y": 400,
+     "size": 52,
+     "color": "yellow",
+     "at": 5.0,
+     "sfx": "blip",
+     "stroke": 6
+    },
+    {
+     "type": "emoji",
+     "e": "🔔",
+     "x": 890,
+     "y": 620,
+     "h": 110,
+     "at": 5.6
+    }
+   ]
+  },
+  {
+   "say": "So what happened to this marvel? Three seconds.",
+   "timer": true,
+   "items": [
+    {
+     "type": "quiz",
+     "q": "What happened to it?",
+     "y": 330,
+     "options": [
+      "Melted down for coins",
+      "No one could rebuild it",
+      "Washed away in a flood"
+     ],
+     "answer": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "No one could rebuild it!",
+   "hold": 0.6,
+   "stick": [
+    [
+     0,
+     "happy"
+    ]
+   ],
+   "items": [
+    {
+     "type": "quiz",
+     "q": "What happened to it?",
+     "y": 330,
+     "options": [
+      "Melted down for coins",
+      "No one could rebuild it",
+      "Washed away in a flood"
+     ],
+     "answer": 1,
+     "at": -2,
+     "reveal": 0.05
+    }
+   ]
+  },
+  {
+   "say": "In 1127 the capital moved, and the tower was taken apart piece by piece. But it was so complex that no one could put it back together.",
+   "stick": [
+    [
+     0,
+     "think"
+    ],
+    [
+     5.5,
+     "nervous"
+    ]
+   ],
+   "items": [
+    {
+     "type": "text",
+     "t": "1127",
+     "y": 280,
+     "size": 80,
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "tower",
+     "x": 560,
+     "y": 1160,
+     "h": 600,
+     "at": -2,
+     "apart_at": 2.6
+    },
+    {
+     "type": "text",
+     "t": "?",
+     "x": 300,
+     "y": 520,
+     "size": 150,
+     "color": "red",
+     "at": 6.2,
+     "sfx": "boom",
+     "dur": 0
+    },
+    {
+     "type": "text",
+     "t": "?",
+     "x": 300,
+     "y": 640,
+     "size": 150,
+     "color": "red",
+     "at": 6.5
+    }
+   ]
+  },
+  {
+   "say": "The new emperor asked Su Song's own son to build another one. He failed too, and believed his father had left out essential parts.",
+   "stick": [
+    [
+     0,
+     "think"
+    ]
+   ],
+   "items": [
+    {
+     "type": "emoji",
+     "e": "📜",
+     "x": 540,
+     "y": 560,
+     "h": 300,
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "t": "MISSING PARTS?",
+     "y": 860,
+     "size": 84,
+     "color": "red",
+     "at": 4.6,
+     "stroke": 6,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "The clock worked. The knowledge to rebuild it did not survive. Did you get it right? Follow for the next one.",
+   "hold": 1.6,
+   "bubble": [
+    5.6,
+    "Follow for more!"
+   ],
+   "stick": [
+    [
+     0,
+     "point"
+    ]
+   ],
+   "items": [
+    {
+     "type": "text",
+     "t": "IT WORKED.",
+     "y": 470,
+     "size": 120,
+     "color": "cyan",
+     "stroke": 6,
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "t": "NO ONE COULD\nREBUILD IT.",
+     "y": 650,
+     "size": 110,
+     "color": "orange",
+     "stroke": 6,
+     "at": 1.4
+    }
+   ]
+  }
+ ],
+ "yt": {
+  "title": "China's 900-Year-Old Clock Tower That No One Could Rebuild #shorts",
+  "description": "Su Song's water-driven clock tower in Kaifeng had an early escapement, the oldest known chain drive and 133 moving figures. After it was taken apart in 1127, nobody could put it back together, not even his son. Did you guess what happened?\n\n#shorts #chinesehistory #history #engineering #quiz",
+  "tags": [
+   "su song",
+   "astronomical clock tower",
+   "chinese history",
+   "song dynasty",
+   "history quiz",
+   "failure mode",
+   "shorts"
+  ]
+ }
+}
