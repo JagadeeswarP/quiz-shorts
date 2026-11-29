@@ -279,9 +279,9 @@ def audio(story, scenes, speech, total, path):
             if it.get('sfx') == 'blip': add(sfx, tone(880, 0.12, 0.2, 20), S['t0'] + it.get('at', 0))
     for at, a in speech: add(voice, a, at)
     env = np.convolve((np.abs(voice) > 0.02).astype(float), np.ones(int(SR * 0.25)) / int(SR * 0.25), 'same')
-    music *= 1 - 0.6 * np.clip(env * 3, 0, 1)
+    music *= 1 - 0.75 * np.clip(env * 3, 0, 1)
     fade = np.ones(n); fl = int(SR * 1.0); fade[-fl:] = np.linspace(1, 0, fl)
-    mix = (music * 0.7 + sfx * 0.7) * fade + voice
+    mix = (music * 0.3 + sfx * 0.6) * fade + voice   # BGM kept low (user request 2026-11-29)
     mix = np.clip(mix / max(1e-6, np.abs(mix).max() / 0.9), -1, 1)
     with wave.open(path, 'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
