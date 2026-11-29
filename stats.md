@@ -84,3 +84,7 @@ Long/challenge videos (kept out of the Shorts averages): challenge-2026-11-15 (H
 - Plan: pre-wrote rows 28–48 (Nov 23–29, 20 new quiz JSONs; row 34 food was already written), all fact-checked with stills checked, marked `written`. Row 35 changed from "longest river" (Nile vs Amazon is disputed) to "Europe's longest river" (Volga).
 - Plan extended: only 5 days were left after Nov 29, so appended rows 67–88 for Dec 5–11 in the same 06/13/18 pattern, weighted to the best formats: GEO flags every 18:00 (+ capitals at 06:00 Dec 11), ANIM/EMOJI/SCI at 06:00 (body, dinosaurs, science and capitals reuse the unused pre-written quizzes, marked `written`), VS/ONE at 13:00; CHAL on Dec 6 at 20:00.
 - Weekly challenge: challenge-2026-11-22 posted as a public landscape long video (5:11, 1920x1080, narrated, 10 s timer, facts read aloud): https://www.youtube.com/watch?v=Y1avO3Wf2kc (row 27).
+
+## 2026-11-29 format change (user request)
+- User: the uploads look like repetitive mass content. Decision: move to a **quiz + story hybrid** (one surprising story per video, hand-written script, visuals built per story, the quiz as the payoff), **2 videos a day**.
+- Both scheduled tasks (3-a-day upload, Sunday weekly review/challenge) **paused** from 2026-11-29 12:12 IST until the new format is built and a sample is approved. Rows 40+ in plan.csv are on hold, not posted.
