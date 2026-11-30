@@ -88,3 +88,4 @@ Long/challenge videos (kept out of the Shorts averages): challenge-2026-11-15 (H
 ## 2026-11-29 format change (user request)
 - User: the uploads look like repetitive mass content. Decision: move to a **quiz + story hybrid** (one surprising story per video, hand-written script, visuals built per story, the quiz as the payoff), **2 videos a day**.
 - Both scheduled tasks (3-a-day upload, Sunday weekly review/challenge) **paused** from 2026-11-29 12:12 IST until the new format is built and a sample is approved. Rows 40+ in plan.csv are on hold, not posted.
+- 2026-11-30 17:03 IST: first story-format Short posted manually at the user's request: su-song-clock-tower (QmNHxhDIbzU), Chinese history, no stick man, lower BGM, drawn visuals (user: no real photos needed). Scheduled uploads still paused.
