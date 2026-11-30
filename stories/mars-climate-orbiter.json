@@ -1,64 +1,386 @@
 {
- "tag": "FAILURE MODE #1",
+ "tag": "FAILURE MODE · SPACE",
  "voice": "af_heart",
  "speed": 1.1,
- "music": {"root": 98, "bpm": 88},
+ "music": {
+  "root": 98,
+  "bpm": 88
+ },
  "scenes": [
-  {"say": "In 1999, NASA lost a 125 million dollar spacecraft at Mars.",
-   "stick": [[0, "wave"]],
+  {
+   "say": "In 1999, NASA lost a 125 million dollar spacecraft at Mars.",
+   "stick": [
+    [
+     0,
+     "wave"
+    ]
+   ],
    "items": [
-    {"type": "text", "t": "SEPTEMBER 1999", "y": 270, "size": 48, "color": "dim", "at": 0.1},
-    {"type": "probe", "path": [[60, 330], [250, 430], [390, 520]], "at": 0.2, "dur": 3.2, "s": 0.8, "trail": [255,140,50]},
-    {"type": "mars", "x": 640, "y": 720, "r": 230, "at": 0, "dur": 0.6},
-    {"type": "text", "t": "$125,000,000", "y": 1070, "size": 110, "color": "orange", "stroke": 6, "at": 2.0, "sfx": "blip"}
-   ]},
-  {"say": "No crash on launch. No broken engine. So what destroyed it? Three seconds.",
+    {
+     "type": "text",
+     "t": "SEPTEMBER 1999",
+     "y": 270,
+     "size": 48,
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "probe",
+     "path": [
+      [
+       60,
+       330
+      ],
+      [
+       250,
+       430
+      ],
+      [
+       390,
+       520
+      ]
+     ],
+     "at": 0.2,
+     "dur": 3.2,
+     "s": 0.8,
+     "trail": [
+      255,
+      140,
+      50
+     ]
+    },
+    {
+     "type": "mars",
+     "x": 640,
+     "y": 720,
+     "r": 230,
+     "at": 0,
+     "dur": 0.6
+    },
+    {
+     "type": "text",
+     "t": "$125,000,000",
+     "y": 1070,
+     "size": 110,
+     "color": "orange",
+     "stroke": 6,
+     "at": 2.0,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "No crash on launch. No broken engine. So what destroyed it? Three seconds.",
    "timer": true,
    "items": [
-    {"type": "quiz", "q": "What doomed it?", "y": 330, "options": ["A computer virus", "Mixed-up units", "It ran out of fuel"], "answer": 1, "at": 0.3}
-   ]},
-  {"say": "Mixed-up units!", "hold": 0.6,
-   "stick": [[0, "happy"]],
+    {
+     "type": "quiz",
+     "q": "What doomed it?",
+     "y": 330,
+     "options": [
+      "A computer virus",
+      "Mixed-up units",
+      "It ran out of fuel"
+     ],
+     "answer": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Mixed-up units!",
+   "hold": 0.6,
+   "stick": [
+    [
+     0,
+     "happy"
+    ]
+   ],
    "items": [
-    {"type": "quiz", "q": "What doomed it?", "y": 330, "options": ["A computer virus", "Mixed-up units", "It ran out of fuel"], "answer": 1, "at": -2, "reveal": 0.05}
-   ]},
-  {"say": "The builder's software reported every thruster push in pound-force seconds. NASA's navigation software read those same numbers as newton-seconds.",
+    {
+     "type": "quiz",
+     "q": "What doomed it?",
+     "y": 330,
+     "options": [
+      "A computer virus",
+      "Mixed-up units",
+      "It ran out of fuel"
+     ],
+     "answer": 1,
+     "at": -2,
+     "reveal": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The builder's software reported every thruster push in pound-force seconds. NASA's navigation software read those same numbers as newton-seconds.",
    "chunk": 3,
-   "stick": [[0, "point"]],
+   "stick": [
+    [
+     0,
+     "point"
+    ]
+   ],
    "items": [
-    {"type": "box", "x": 540, "y": 400, "w": 760, "h": 250, "t": "BUILDER'S SOFTWARE", "sub": "lbf·s", "color": "orange", "at": 0.2, "sfx": "blip"},
-    {"type": "line", "pts": [[540, 545], [540, 735]], "smooth": false, "color": "ink", "w": 8, "at": 2.6, "dur": 0.6},
-    {"type": "text", "t": "same number", "x": 740, "y": 640, "size": 40, "color": "dim", "at": 3.0},
-    {"type": "box", "x": 540, "y": 880, "w": 760, "h": 250, "t": "NASA NAVIGATION", "sub": "N·s", "color": "cyan", "at": 4.6, "sfx": "blip"},
-    {"type": "emoji", "e": "⚠️", "x": 880, "y": 1060, "h": 110, "at": 7.0}
-   ]},
-  {"say": "But one pound-force is about four and a half newtons. So every push was counted at less than a quarter of its real size.",
-   "stick": [[0, "think"], [4.5, "nervous"]],
+    {
+     "type": "box",
+     "x": 540,
+     "y": 400,
+     "w": 760,
+     "h": 250,
+     "t": "BUILDER'S SOFTWARE",
+     "sub": "lbf·s",
+     "color": "orange",
+     "at": 0.2,
+     "sfx": "blip"
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       540,
+       545
+      ],
+      [
+       540,
+       735
+      ]
+     ],
+     "smooth": false,
+     "color": "ink",
+     "w": 8,
+     "at": 2.6,
+     "dur": 0.6
+    },
+    {
+     "type": "text",
+     "t": "same number",
+     "x": 740,
+     "y": 640,
+     "size": 40,
+     "color": "dim",
+     "at": 3.0
+    },
+    {
+     "type": "box",
+     "x": 540,
+     "y": 880,
+     "w": 760,
+     "h": 250,
+     "t": "NASA NAVIGATION",
+     "sub": "N·s",
+     "color": "cyan",
+     "at": 4.6,
+     "sfx": "blip"
+    },
+    {
+     "type": "emoji",
+     "e": "⚠️",
+     "x": 880,
+     "y": 1060,
+     "h": 110,
+     "at": 7.0
+    }
+   ]
+  },
+  {
+   "say": "But one pound-force is about four and a half newtons. So every push was counted at less than a quarter of its real size.",
+   "stick": [
+    [
+     0,
+     "think"
+    ],
+    [
+     4.5,
+     "nervous"
+    ]
+   ],
    "items": [
-    {"type": "text", "t": "1 lbf ≈ 4.45 N", "y": 320, "size": 96, "color": "yellow", "at": 0.2},
-    {"type": "bar", "x": 120, "y": 540, "len": 600, "h": 80, "color": "orange", "t": "real push", "at": 0.8, "dur": 1.0},
-    {"type": "bar", "x": 120, "y": 700, "len": 135, "h": 80, "color": "cyan", "t": "what NASA saw", "at": 4.2, "dur": 0.8, "sfx": "blip"},
-    {"type": "text", "t": "× 4.45 too small", "y": 920, "size": 72, "color": "red", "at": 5.5}
-   ]},
-  {"say": "For nine months, the tiny errors added up. The probe arrived far lower than planned, slipped behind Mars, and was never heard from again.",
-   "stick": [[0, "think"], [5.0, "nervous"]],
+    {
+     "type": "text",
+     "t": "1 lbf ≈ 4.45 N",
+     "y": 320,
+     "size": 96,
+     "color": "yellow",
+     "at": 0.2
+    },
+    {
+     "type": "bar",
+     "x": 120,
+     "y": 540,
+     "len": 600,
+     "h": 80,
+     "color": "orange",
+     "t": "real push",
+     "at": 0.8,
+     "dur": 1.0
+    },
+    {
+     "type": "bar",
+     "x": 120,
+     "y": 700,
+     "len": 135,
+     "h": 80,
+     "color": "cyan",
+     "t": "what NASA saw",
+     "at": 4.2,
+     "dur": 0.8,
+     "sfx": "blip"
+    },
+    {
+     "type": "text",
+     "t": "× 4.45 too small",
+     "y": 920,
+     "size": 72,
+     "color": "red",
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "say": "For nine months, the tiny errors added up. The probe arrived far lower than planned, slipped behind Mars, and was never heard from again.",
+   "stick": [
+    [
+     0,
+     "think"
+    ],
+    [
+     5.0,
+     "nervous"
+    ]
+   ],
    "items": [
-    {"type": "line", "pts": [[150, 700], [200, 420], [540, 300], [880, 420], [930, 700]], "color": "dim", "w": 5, "dash": 22, "at": 0.3, "dur": 1.6, "label": "PLANNED", "lxy": [880, 330]},
-    {"type": "probe", "path": [[60, 260], [200, 360], [330, 470], [430, 560]], "at": 2.6, "dur": 4.8, "s": 0.7, "trail": [255,140,50]},
-    {"type": "mars", "x": 540, "y": 720, "r": 260, "glow": 0.7, "at": 0, "dur": 0.6},
-    {"type": "text", "t": "SIGNAL LOST", "y": 1080, "size": 100, "color": "red", "stroke": 6, "at": 7.6, "sfx": "boom", "dur": 0}
-   ]},
-  {"say": "One missing unit conversion. That's the failure mode. Did you get it right? Follow for the next one.",
-   "hold": 1.6, "bubble": [5.2, "Follow for more!"],
-   "stick": [[0, "point"]],
+    {
+     "type": "line",
+     "pts": [
+      [
+       150,
+       700
+      ],
+      [
+       200,
+       420
+      ],
+      [
+       540,
+       300
+      ],
+      [
+       880,
+       420
+      ],
+      [
+       930,
+       700
+      ]
+     ],
+     "color": "dim",
+     "w": 5,
+     "dash": 22,
+     "at": 0.3,
+     "dur": 1.6,
+     "label": "PLANNED",
+     "lxy": [
+      880,
+      330
+     ]
+    },
+    {
+     "type": "probe",
+     "path": [
+      [
+       60,
+       260
+      ],
+      [
+       200,
+       360
+      ],
+      [
+       330,
+       470
+      ],
+      [
+       430,
+       560
+      ]
+     ],
+     "at": 2.6,
+     "dur": 4.8,
+     "s": 0.7,
+     "trail": [
+      255,
+      140,
+      50
+     ]
+    },
+    {
+     "type": "mars",
+     "x": 540,
+     "y": 720,
+     "r": 260,
+     "glow": 0.7,
+     "at": 0,
+     "dur": 0.6
+    },
+    {
+     "type": "text",
+     "t": "SIGNAL LOST",
+     "y": 1080,
+     "size": 100,
+     "color": "red",
+     "stroke": 6,
+     "at": 7.6,
+     "sfx": "boom",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "say": "One missing unit conversion. That's the failure mode. Did you get it right? Follow for the next one.",
+   "hold": 1.6,
+   "bubble": [
+    5.2,
+    "Follow for more!"
+   ],
+   "stick": [
+    [
+     0,
+     "point"
+    ]
+   ],
    "items": [
-    {"type": "text", "t": "lbf ≠ N", "y": 520, "size": 190, "color": "orange", "stroke": 8, "at": 0.2},
-    {"type": "text", "t": "ONE MISSING\nUNIT CONVERSION", "y": 780, "size": 70, "color": "ink", "at": 1.0}
-   ]}
+    {
+     "type": "text",
+     "t": "lbf ≠ N",
+     "y": 520,
+     "size": 190,
+     "color": "orange",
+     "stroke": 8,
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "t": "ONE MISSING\nUNIT CONVERSION",
+     "y": 780,
+     "size": 70,
+     "color": "ink",
+     "at": 1.0
+    }
+   ]
+  }
  ],
  "yt": {
   "title": "NASA Lost a $125M Mars Probe to a Units Mix-Up #shorts",
   "description": "In 1999 the Mars Climate Orbiter reached Mars far too low and was never heard from again. The cause: one program reported thruster data in pound-force seconds and another read it as newton-seconds. Did you guess it before the reveal?\n\nSource: NASA Mars Climate Orbiter Mishap Investigation Board report (1999).\n\n#shorts #space #nasa #engineering #quiz",
-  "tags": ["mars climate orbiter", "nasa", "engineering failure", "space quiz", "units", "failure mode", "shorts"]
+  "tags": [
+   "mars climate orbiter",
+   "nasa",
+   "engineering failure",
+   "space quiz",
+   "units",
+   "failure mode",
+   "shorts"
+  ]
  }
 }
