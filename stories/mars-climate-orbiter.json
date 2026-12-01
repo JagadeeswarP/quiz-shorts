@@ -9,12 +9,6 @@
  "scenes": [
   {
    "say": "In 1999, NASA lost a 125 million dollar spacecraft at Mars.",
-   "stick": [
-    [
-     0,
-     "wave"
-    ]
-   ],
    "items": [
     {
      "type": "text",
@@ -79,10 +73,10 @@
      "y": 330,
      "options": [
       "A computer virus",
-      "Mixed-up units",
-      "It ran out of fuel"
+      "It ran out of fuel",
+      "Mixed-up units"
      ],
-     "answer": 1,
+     "answer": 2,
      "at": 0.3
     }
    ]
@@ -90,12 +84,6 @@
   {
    "say": "Mixed-up units!",
    "hold": 0.6,
-   "stick": [
-    [
-     0,
-     "happy"
-    ]
-   ],
    "items": [
     {
      "type": "quiz",
@@ -103,10 +91,10 @@
      "y": 330,
      "options": [
       "A computer virus",
-      "Mixed-up units",
-      "It ran out of fuel"
+      "It ran out of fuel",
+      "Mixed-up units"
      ],
-     "answer": 1,
+     "answer": 2,
      "at": -2,
      "reveal": 0.05
     }
@@ -115,12 +103,6 @@
   {
    "say": "The builder's software reported every thruster push in pound-force seconds. NASA's navigation software read those same numbers as newton-seconds.",
    "chunk": 3,
-   "stick": [
-    [
-     0,
-     "point"
-    ]
-   ],
    "items": [
     {
      "type": "box",
@@ -185,16 +167,6 @@
   },
   {
    "say": "But one pound-force is about four and a half newtons. So every push was counted at less than a quarter of its real size.",
-   "stick": [
-    [
-     0,
-     "think"
-    ],
-    [
-     4.5,
-     "nervous"
-    ]
-   ],
    "items": [
     {
      "type": "text",
@@ -239,16 +211,6 @@
   },
   {
    "say": "For nine months, the tiny errors added up. The probe arrived far lower than planned, slipped behind Mars, and was never heard from again.",
-   "stick": [
-    [
-     0,
-     "think"
-    ],
-    [
-     5.0,
-     "nervous"
-    ]
-   ],
    "items": [
     {
      "type": "line",
@@ -342,12 +304,6 @@
    "bubble": [
     5.2,
     "Follow for more!"
-   ],
-   "stick": [
-    [
-     0,
-     "point"
-    ]
    ],
    "items": [
     {
