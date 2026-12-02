@@ -9,6 +9,7 @@ that appear at `at` seconds into the scene and animate over `dur`:
   text {t, x, y, size, color}         emoji {e, x, y, h}
           mars {x, y, r}               probe {path [[x,y],...]}
   line {pts, color, w, dash}          box {x, y, w, h, t, sub, color}   bar {x, y, len, h, color, t}
+  bridge {y, x0, x1, tower_h, mode still|wave|twist, amp, hz, truss, fall_at}  (suspension bridge side view)
   quiz {q, options, answer, reveal}   (reveal = seconds into scene when the right answer lights up)
 Coordinates are on the 1080x1920 canvas. Keep the visual area y 200-1150; captions sit at y 1290; the stick
 man stands bottom-left; keep x > 950 between y 1000-1700 clear for the Shorts buttons.
@@ -170,6 +171,74 @@ def item(im, d, it, ts):
             for kk in range(5):
                 yy = wy - wr * 1.6 + ((ts * 260 + kk * 40) % (wr * 1.2))
                 d.line([(wx - wr * 0.6, yy), (wx - wr * 0.6, yy + 22)], fill=C('cyan'), width=6)
+    elif k == 'bridge':
+        # suspension bridge side view: 2 towers, main cable, hangers, deck. mode still|wave|twist (amp px, hz),
+        # `truss` draws a deep lattice deck, `fall_at` (scene seconds) drops the middle span into the water.
+        x0, x1, y = it.get('x0', 70), it.get('x1', 1010), it['y']; th = it.get('tower_h', 330); grow = ease(min(1, ts / 0.7))
+        mode = it.get('mode', 'still'); amp = it.get('amp', 30) * ease(min(1, ts / 1.5)); hz = it.get('hz', 0.6)
+        steel, ink = C(it.get('color', 'dim')), PAL['ink']; dh = it.get('deck_h', 16)
+        ta, tb = x0 + (x1 - x0) * 0.2, x0 + (x1 - x0) * 0.8
+        fall = None if 'fall_at' not in it else ts - (it['fall_at'] - it.get('at', 0))
+        if fall is not None and fall > 0: amp *= max(0.0, 1 - fall * 1.5)   # motion dies once the span is gone
+        if it.get('water', True):
+            wy = y + 150
+            for j in range(3):
+                pts = [(xx, wy + j * 34 + 8 * math.sin(xx / 60 + ts * 2 + j)) for xx in range(0, W + 20, 20)]
+                d.line(pts, fill=C('cyan'), width=4)
+        for tx in (ta, tb):   # towers
+            top = y - th * grow; d.rectangle((tx - 14, top, tx + 14, y + 140), fill=steel, outline=ink, width=3)
+            for q in (0.3, 0.65): d.line([(tx - 14, y - th * q * grow), (tx + 14, y - th * q * grow)], fill=ink, width=3)
+        def off(xx):
+            s = (xx - ta) / (tb - ta)
+            if mode == 'wave': return amp * math.sin(math.pi * 2 * s) * math.sin(2 * math.pi * hz * ts) if 0 < s < 1 else 0, 0
+            if mode == 'twist':
+                a = amp * math.sin(math.pi * 2 * s) * math.sin(2 * math.pi * hz * ts) if 0 < s < 1 else 0
+                return 0, a
+            return 0, 0
+        broken = fall is not None and fall >= 0
+        xs = list(range(int(x0), int(x1) + 1, 12))
+        def gone(xx): return broken and ta + (tb - ta) * 0.12 < xx < tb - (tb - ta) * 0.12
+        # main cable (sags between towers, straight to anchors outside)
+        cab = []
+        for xx in xs:
+            if xx < ta: cy = (y - th * grow) + (th * grow - 20) * (ta - xx) / (ta - x0)
+            elif xx > tb: cy = (y - th * grow) + (th * grow - 20) * (xx - tb) / (x1 - tb)
+            else: s = (xx - ta) / (tb - ta); cy = (y - th * grow) + (th * grow - 40) * 4 * s * (1 - s)
+            cab.append((xx, cy + (off(xx)[0] * 0.5 if not broken else 0)))
+        d.line(cab, fill=ink, width=5, joint='curve')
+        top_e, bot_e = [], []
+        for xx in xs:
+            v, tw = off(xx)
+            if broken and gone(xx): top_e.append(None); bot_e.append(None); continue
+            top_e.append((xx, y + v - dh / 2 - tw)); bot_e.append((xx, y + v + dh / 2 + tw))
+        for i, xx in enumerate(xs[::3]):   # hangers
+            j = i * 3
+            if top_e[j] and ta < xx < tb: d.line([cab[j], top_e[j]], fill=ink, width=2)
+        segs, cur = [], []
+        for a, b in zip(top_e, bot_e):
+            if a is None:
+                if cur: segs.append(cur); cur = []
+            else: cur.append((a, b))
+        if cur: segs.append(cur)
+        dcol = C(it.get('deck', 'yellow'))
+        for sg in segs:
+            if len(sg) < 2: continue
+            poly = [p[0] for p in sg] + [p[1] for p in sg][::-1]; d.polygon(poly, fill=dcol, outline=INK)
+            if it.get('truss'):
+                tdh = it.get('truss_h', 60)
+                for (a, b), (a2, b2) in zip(sg[::3], sg[3::3]):
+                    d.line([a, (a2[0], b2[1] + tdh)], fill=steel, width=3); d.line([(a[0], b[1] + tdh), (a2[0], b2[1] + tdh)], fill=steel, width=3)
+                    d.line([(a[0], a[1]), (a[0], b[1] + tdh)], fill=steel, width=3)
+        if broken:   # falling pieces
+            g = fall; cx0, cx1 = ta + (tb - ta) * 0.12, tb - (tb - ta) * 0.12; n = 5
+            for p_ in range(n):
+                px = cx0 + (cx1 - cx0) * (p_ + 0.5) / n; py = y + 0.5 * 2200 * g * g * (0.8 + 0.08 * p_)
+                if py > y + 175: continue
+                L = (cx1 - cx0) / n * 0.9; ang = (p_ - 2) * 0.5 * min(1, g * 2)
+                dx, dy = math.cos(ang) * L / 2, math.sin(ang) * L / 2
+                d.line([(px - dx, py - dy), (px + dx, py + dy)], fill=dcol, width=dh)
+            if 0.15 < g < 1.2:
+                for p_ in range(9): sx = cx0 + (cx1 - cx0) * p_ / 8; sh = 120 * math.sin(math.pi * min(1, (g - 0.15) / 1.0)); d.line([(sx, y + 160), (sx + (p_ - 4) * 6, y + 160 - sh)], fill=(220, 240, 255), width=8)
     elif k == 'bar':
         L = it['len'] * u; col = C(it.get('color', 'orange'))
         rr(d, (it['x'], it['y'] - it['h'] / 2, it['x'] + max(it['h'], L), it['y'] + it['h'] / 2), it['h'] / 2, col)

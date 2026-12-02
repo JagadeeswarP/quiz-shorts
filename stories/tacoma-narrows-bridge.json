@@ -1,0 +1,284 @@
+{
+ "tag": "FAILURE MODE · ENGINEERING",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "palette": {
+  "bg": [
+   28,
+   32,
+   38
+  ],
+  "grid": [
+   46,
+   52,
+   60
+  ],
+  "ink": [
+   236,
+   239,
+   243
+  ],
+  "cyan": [
+   130,
+   185,
+   220
+  ],
+  "dim": [
+   150,
+   160,
+   172
+  ],
+  "orange": [
+   250,
+   200,
+   40
+  ],
+  "yellow": [
+   250,
+   200,
+   40
+  ],
+  "red": [
+   255,
+   95,
+   80
+  ],
+  "green": [
+   90,
+   220,
+   130
+  ]
+ },
+ "music": {
+  "root": 116,
+  "bpm": 94
+ },
+ "scenes": [
+  {
+   "say": "In 1940, America opened the third-longest suspension bridge on Earth. Four months later, it fell into the sea.",
+   "items": [
+    {
+     "type": "text",
+     "t": "TACOMA, USA · 1940",
+     "y": 290,
+     "size": 54,
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "bridge",
+     "y": 760,
+     "tower_h": 300,
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "t": "4 MONTHS",
+     "y": 1080,
+     "size": 120,
+     "color": "yellow",
+     "stroke": 6,
+     "at": 4.2,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "Even in a light breeze, its road rose and fell in waves. Workers nicknamed it Galloping Gertie.",
+   "items": [
+    {
+     "type": "bridge",
+     "y": 700,
+     "tower_h": 300,
+     "mode": "wave",
+     "amp": 40,
+     "hz": 0.7,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "t": "\"GALLOPING GERTIE\"",
+     "y": 1060,
+     "size": 80,
+     "color": "yellow",
+     "stroke": 6,
+     "at": 3.6,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "On November 7th, it came down. What destroyed it? Three seconds.",
+   "timer": true,
+   "items": [
+    {
+     "type": "quiz",
+     "q": "What brought it down?",
+     "y": 330,
+     "options": [
+      "Wind made it twist",
+      "An earthquake",
+      "Too many trucks"
+     ],
+     "answer": 0,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "The wind made it twist!",
+   "hold": 0.6,
+   "items": [
+    {
+     "type": "quiz",
+     "q": "What brought it down?",
+     "y": 330,
+     "options": [
+      "Wind made it twist",
+      "An earthquake",
+      "Too many trucks"
+     ],
+     "answer": 0,
+     "at": -2,
+     "reveal": 0.05
+    }
+   ]
+  },
+  {
+   "say": "That morning, a steady wind of about forty miles an hour hit the bridge. The road stopped bouncing, and started to twist.",
+   "items": [
+    {
+     "type": "text",
+     "t": "40 mph · 64 km/h",
+     "y": 300,
+     "size": 84,
+     "color": "cyan",
+     "at": 0.3
+    },
+    {
+     "type": "emoji",
+     "e": "💨",
+     "x": 540,
+     "y": 440,
+     "h": 130,
+     "at": 0.6
+    },
+    {
+     "type": "bridge",
+     "y": 760,
+     "tower_h": 300,
+     "mode": "twist",
+     "amp": 34,
+     "hz": 0.55,
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "say": "Each twist caught more wind, so the motion kept growing, until the middle span snapped off and dropped into the water.",
+   "items": [
+    {
+     "type": "bridge",
+     "y": 760,
+     "tower_h": 300,
+     "mode": "twist",
+     "amp": 70,
+     "hz": 0.6,
+     "at": 0,
+     "fall_at": 4.4
+    },
+    {
+     "type": "text",
+     "t": "COLLAPSE",
+     "y": 1080,
+     "size": 110,
+     "color": "red",
+     "stroke": 6,
+     "at": 4.8,
+     "sfx": "boom",
+     "dur": 0
+    }
+   ],
+   "hold": 1.2
+  },
+  {
+   "say": "The flaw: its deck was stiffened by girders just eight feet deep, not the twenty-five-foot trusses first planned. Far too flexible.",
+   "chunk": 3,
+   "items": [
+    {
+     "type": "box",
+     "x": 540,
+     "y": 420,
+     "w": 780,
+     "h": 250,
+     "t": "GERTIE'S GIRDERS",
+     "sub": "8 ft deep",
+     "color": "red",
+     "at": 0.3,
+     "sfx": "blip"
+    },
+    {
+     "type": "box",
+     "x": 540,
+     "y": 760,
+     "w": 780,
+     "h": 250,
+     "t": "FIRST PLAN: TRUSSES",
+     "sub": "25 ft deep",
+     "color": "cyan",
+     "at": 3.6,
+     "sfx": "blip"
+    },
+    {
+     "type": "emoji",
+     "e": "⚠️",
+     "x": 860,
+     "y": 1010,
+     "h": 100,
+     "at": 6.8
+    }
+   ]
+  },
+  {
+   "say": "The 1950 replacement got deep trusses, and wind tunnel tests became standard. Did you guess it? Follow for the next one.",
+   "hold": 1.6,
+   "bubble": [
+    5.2,
+    "Follow for more!"
+   ],
+   "items": [
+    {
+     "type": "bridge",
+     "y": 560,
+     "tower_h": 260,
+     "truss": true,
+     "truss_h": 70,
+     "deck": "cyan",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "t": "TEST IT IN THE WIND",
+     "y": 1000,
+     "size": 74,
+     "color": "yellow",
+     "stroke": 6,
+     "at": 3.0
+    }
+   ]
+  }
+ ],
+ "yt": {
+  "title": "The Bridge That Wind Twisted Apart #shorts",
+  "description": "Four months after it opened in 1940, the Tacoma Narrows Bridge started twisting in a steady 40 mph wind until its middle span broke off. Its very shallow deck made it far too flexible, and the lesson changed how every big bridge is designed.\n\nSource: Washington State DOT, Tacoma Narrows Bridge history; Wikipedia.\n\n#shorts #engineering #bridge #history #quiz",
+  "tags": [
+   "tacoma narrows bridge",
+   "galloping gertie",
+   "engineering failure",
+   "bridge collapse",
+   "engineering quiz",
+   "failure mode",
+   "shorts"
+  ]
+ }
+}
