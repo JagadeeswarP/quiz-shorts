@@ -1,0 +1,334 @@
+{
+ "tag": "FAILURE MODE · BUSINESS",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "palette": {
+  "bg": [
+   30,
+   30,
+   34
+  ],
+  "grid": [
+   50,
+   48,
+   52
+  ],
+  "ink": [
+   240,
+   238,
+   236
+  ],
+  "cyan": [
+   200,
+   200,
+   206
+  ],
+  "dim": [
+   160,
+   156,
+   158
+  ],
+  "orange": [
+   240,
+   70,
+   60
+  ],
+  "yellow": [
+   255,
+   205,
+   90
+  ],
+  "red": [
+   235,
+   55,
+   55
+  ],
+  "green": [
+   90,
+   220,
+   130
+  ]
+ },
+ "music": {
+  "root": 130,
+  "bpm": 100
+ },
+ "scenes": [
+  {
+   "say": "In 1985, Coca-Cola changed its famous recipe for the first time in ninety-nine years. Seventy-nine days later, it gave up.",
+   "items": [
+    {
+     "type": "text",
+     "t": "USA · 1985",
+     "y": 290,
+     "size": 54,
+     "color": "dim",
+     "at": 0.1
+    },
+    {
+     "type": "emoji",
+     "e": "🥤",
+     "x": 540,
+     "y": 640,
+     "h": 300,
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "t": "NEW RECIPE",
+     "y": 920,
+     "size": 96,
+     "color": "red",
+     "stroke": 6,
+     "at": 2.0,
+     "sfx": "blip"
+    },
+    {
+     "type": "text",
+     "t": "79 DAYS",
+     "y": 1070,
+     "size": 110,
+     "color": "yellow",
+     "stroke": 6,
+     "at": 4.6,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "Coke's lead over Pepsi had been slipping for fifteen years. And in blind taste tests, people kept choosing Pepsi.",
+   "items": [
+    {
+     "type": "box",
+     "x": 540,
+     "y": 440,
+     "w": 800,
+     "h": 250,
+     "t": "COKE'S LEAD",
+     "sub": "slipping 15 yrs",
+     "color": "red",
+     "at": 0.3,
+     "sfx": "blip"
+    },
+    {
+     "type": "box",
+     "x": 540,
+     "y": 780,
+     "w": 800,
+     "h": 250,
+     "t": "BLIND TASTE TESTS",
+     "sub": "Pepsi wins",
+     "color": "cyan",
+     "at": 3.4,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "So why did Coke change a drink people already loved? Three seconds.",
+   "timer": true,
+   "items": [
+    {
+     "type": "quiz",
+     "q": "Why change the recipe?",
+     "y": 330,
+     "options": [
+      "The recipe was lost",
+      "A sugar shortage",
+      "To win taste tests"
+     ],
+     "answer": 2,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "To win the taste tests!",
+   "hold": 0.6,
+   "items": [
+    {
+     "type": "quiz",
+     "q": "Why change the recipe?",
+     "y": 330,
+     "options": [
+      "The recipe was lost",
+      "A sugar shortage",
+      "To win taste tests"
+     ],
+     "answer": 2,
+     "at": -2,
+     "reveal": 0.05
+    }
+   ]
+  },
+  {
+   "say": "The new, sweeter Coke beat both Pepsi and the old Coke in tests with nearly two hundred thousand people.",
+   "items": [
+    {
+     "type": "text",
+     "t": "~200,000",
+     "y": 330,
+     "size": 130,
+     "color": "yellow",
+     "stroke": 6,
+     "at": 0.3,
+     "sfx": "blip"
+    },
+    {
+     "type": "text",
+     "t": "PEOPLE TASTED IT",
+     "y": 470,
+     "size": 60,
+     "color": "dim",
+     "at": 0.6
+    },
+    {
+     "type": "emoji",
+     "e": "🏆",
+     "x": 540,
+     "y": 680,
+     "h": 160,
+     "at": 2.4
+    },
+    {
+     "type": "text",
+     "t": "BEAT PEPSI",
+     "y": 860,
+     "size": 84,
+     "color": "red",
+     "stroke": 6,
+     "at": 2.8,
+     "sfx": "blip"
+    },
+    {
+     "type": "text",
+     "t": "BEAT OLD COKE",
+     "y": 980,
+     "size": 84,
+     "color": "red",
+     "stroke": 6,
+     "at": 3.6,
+     "sfx": "blip"
+    }
+   ]
+  },
+  {
+   "say": "But fans were furious. By June, Coke's hotline got fifteen hundred calls a day, up from four hundred. Some poured New Coke down the drain.",
+   "items": [
+    {
+     "type": "emoji",
+     "e": "☎️",
+     "x": 540,
+     "y": 330,
+     "h": 150,
+     "at": 0.2
+    },
+    {
+     "type": "bar",
+     "x": 140,
+     "y": 560,
+     "len": 160,
+     "h": 80,
+     "color": "dim",
+     "t": "400 / day",
+     "at": 2.6
+    },
+    {
+     "type": "bar",
+     "x": 140,
+     "y": 700,
+     "len": 600,
+     "h": 80,
+     "color": "red",
+     "t": "1,500 / day",
+     "at": 3.6,
+     "sfx": "blip"
+    },
+    {
+     "type": "text",
+     "t": "ANGRY FANS",
+     "y": 960,
+     "size": 100,
+     "color": "red",
+     "stroke": 6,
+     "at": 6.0,
+     "sfx": "boom"
+    }
+   ]
+  },
+  {
+   "say": "On July eleventh, the old recipe came back as Coca-Cola Classic, and it soon outsold the new one.",
+   "items": [
+    {
+     "type": "text",
+     "t": "JULY 11, 1985",
+     "y": 300,
+     "size": 80,
+     "color": "dim",
+     "at": 0.2
+    },
+    {
+     "type": "box",
+     "x": 540,
+     "y": 600,
+     "w": 820,
+     "h": 280,
+     "t": "THE OLD RECIPE",
+     "sub": "IS BACK",
+     "color": "yellow",
+     "at": 1.8,
+     "sfx": "blip"
+    },
+    {
+     "type": "emoji",
+     "e": "🎉",
+     "x": 540,
+     "y": 950,
+     "h": 150,
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "say": "The tests measured taste, but not how much people loved the original. Did you guess it? Follow for tomorrow's story.",
+   "hold": 1.6,
+   "bubble": [
+    5.4,
+    "Follow for more!"
+   ],
+   "items": [
+    {
+     "type": "emoji",
+     "e": "❤️",
+     "x": 540,
+     "y": 520,
+     "h": 220,
+     "at": 0.3
+    },
+    {
+     "type": "text",
+     "t": "TASTE ISN'T\nEVERYTHING",
+     "y": 880,
+     "size": 92,
+     "color": "yellow",
+     "stroke": 6,
+     "at": 2.8
+    }
+   ]
+  }
+ ],
+ "yt": {
+  "title": "The Soda Change America Rejected in 79 Days #shorts",
+  "description": "In 1985 Coca-Cola swapped its 99-year-old recipe for a sweeter one that won nearly 200,000 taste tests, then brought the original back as Coca-Cola Classic 79 days later after a wave of angry calls. The tests never measured how attached people were to the old drink.\n\nSource: The Coca-Cola Company, \"New Coke: The Most Memorable Marketing Blunder Ever?\"; History.com.\n\n#shorts #business #history #marketing #quiz",
+  "tags": [
+   "new coke",
+   "coca-cola classic",
+   "1985",
+   "marketing mistake",
+   "business history",
+   "business quiz",
+   "failure mode",
+   "shorts"
+  ]
+ }
+}
